@@ -1,3 +1,3 @@
 # Home
-# Setup Procedures[test](wiki/setup-procedures)
+# Setup Procedures[test](wiki/"setup-procedures")
 # Images
