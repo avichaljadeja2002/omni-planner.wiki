@@ -1,3 +1,4 @@
-# [Home](Home)
+# [Home](home)
 # [Setup Procedures](setup_procedures)
-# Images
+# [Images](images)
+# [References](references)
